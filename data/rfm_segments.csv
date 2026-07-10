@@ -1,0 +1,797 @@
+CustomerID,recency_days,frequency,monetary,R,F,M,RFM_Score,Segment,Country
+C100000,5,35,13960.09,4,4,4,444,Champions,France
+C100001,1,17,7837.74,5,2,2,522,New Customers,Germany
+C100002,3,11,2431.78,5,1,1,511,New Customers,Poland
+C100003,4,39,14920.81,5,5,4,554,Champions,Netherlands
+C100004,3,33,13503.43,5,4,4,544,Champions,Germany
+C100005,10,8,2492.54,4,1,1,411,New Customers,Belgium
+C100006,4,37,13402.41,5,4,4,544,Champions,France
+C100007,9,25,8628.47,4,3,3,433,Loyal Customers,France
+C100008,56,36,11133.17,1,4,3,143,At Risk,Germany
+C100009,23,47,24698.079999999998,2,5,5,255,At Risk,Austria
+C100010,16,12,6767.18,3,1,2,312,Needs Attention,Germany
+C100011,7,43,16572.81,4,5,5,455,Champions,Poland
+C100012,28,19,8391.24,2,2,3,223,Hibernating,Netherlands
+C100013,3,11,5188.87,5,1,2,512,New Customers,France
+C100014,14,37,22874.59,3,4,5,345,Loyal Customers,Germany
+C100015,24,28,10446.1,2,3,3,233,Hibernating,Germany
+C100016,11,13,3385.1,3,2,1,321,Needs Attention,Austria
+C100017,18,21,11516.960000000001,3,3,3,333,Loyal Customers,Germany
+C100018,32,42,25023.760000000002,2,5,5,255,At Risk,France
+C100020,15,34,10174.18,3,4,3,343,Loyal Customers,France
+C100021,1,45,18939.71,5,5,5,555,Champions,Germany
+C100022,44,6,2104.71,1,1,1,111,Lost,Belgium
+C100023,15,55,28669.53,3,5,5,355,Loyal Customers,Poland
+C100024,22,24,9901.03,2,3,3,233,Hibernating,France
+C100025,7,4,2464.31,4,1,1,411,New Customers,Germany
+C100026,23,22,7770.38,2,3,2,232,Hibernating,Austria
+C100027,5,23,14029.98,4,3,4,434,Loyal Customers,Germany
+C100028,8,26,8598.83,4,3,3,433,Loyal Customers,Germany
+C100029,128,32,9858.699999999999,1,4,3,143,At Risk,Netherlands
+C100030,20,25,9179.98,2,3,3,233,Hibernating,France
+C100031,49,4,912.7499999999999,1,1,1,111,Lost,Belgium
+C100032,17,34,18351.16,3,4,5,345,Loyal Customers,Germany
+C100033,9,8,2200.94,4,1,1,411,New Customers,Germany
+C100034,20,32,12146.5,2,4,4,244,At Risk,Austria
+C100035,16,29,10636.26,3,3,3,333,Loyal Customers,Germany
+C100036,10,41,16831.67,4,5,5,455,Champions,Germany
+C100037,29,15,7610.0599999999995,2,2,2,222,Lost,Austria
+C100038,77,41,13183.72,1,5,4,154,At Risk,Germany
+C100039,24,37,18745.5,2,4,5,245,At Risk,Netherlands
+C100040,19,13,4585.61,2,2,2,222,Lost,Germany
+C100041,17,41,14608.62,3,5,4,354,Loyal Customers,France
+C100042,1,33,21417.93,5,4,5,545,Champions,Netherlands
+C100043,2,19,7865.929999999999,5,2,2,522,New Customers,Germany
+C100044,36,37,18194.86,1,4,5,145,At Risk,France
+C100045,2,33,14298.550000000001,5,4,4,544,Champions,France
+C100046,28,34,14512.7,2,4,4,244,At Risk,Germany
+C100047,1,22,8693.279999999999,5,3,3,533,Loyal Customers,Germany
+C100048,12,1,498.8,3,1,1,311,Needs Attention,Netherlands
+C100049,4,14,7161.5,5,2,2,522,New Customers,Germany
+C100050,55,36,16142.24,1,4,4,144,At Risk,Germany
+C100051,31,38,18930.81,2,5,5,255,At Risk,Germany
+C100052,20,38,16760.77,2,5,5,255,At Risk,France
+C100053,38,24,5276.66,1,3,2,132,Hibernating,Netherlands
+C100054,20,50,15175.22,2,5,4,254,At Risk,Netherlands
+C100055,55,22,11913.76,1,3,4,134,Hibernating,France
+C100056,2,15,6965.2,5,2,2,522,New Customers,Austria
+C100057,39,7,2161.46,1,1,1,111,Lost,Austria
+C100058,6,14,3560.67,4,2,1,421,New Customers,Germany
+C100059,10,30,10845.26,4,3,3,433,Loyal Customers,Germany
+C100060,4,19,7623.87,5,2,2,522,New Customers,Netherlands
+C100061,47,16,3491.15,1,2,1,121,Lost,Austria
+C100062,10,47,21005.86,4,5,5,455,Champions,Austria
+C100063,10,19,7261.5,4,2,2,422,New Customers,France
+C100064,4,27,8906.78,5,3,3,533,Loyal Customers,Netherlands
+C100065,2,31,14169.11,5,4,4,544,Champions,Austria
+C100066,7,11,3089.91,4,1,1,411,New Customers,Austria
+C100067,46,14,3298.69,1,2,1,121,Lost,Germany
+C100068,7,21,5100.28,4,3,2,432,Loyal Customers,Germany
+C100069,9,18,5493.68,4,2,2,422,New Customers,Germany
+C100070,23,13,6044.73,2,2,2,222,Lost,Germany
+C100071,6,23,10456.82,4,3,3,433,Loyal Customers,Germany
+C100072,2,39,13593.13,5,5,4,554,Champions,Poland
+C100073,28,14,4649.39,2,2,2,222,Lost,Germany
+C100074,14,10,2315.7,3,1,1,311,Needs Attention,Germany
+C100075,8,1,803.1399999999999,4,1,1,411,New Customers,Germany
+C100076,20,44,22590.59,2,5,5,255,At Risk,Germany
+C100077,56,34,15391.73,1,4,4,144,At Risk,Netherlands
+C100078,3,8,2712.4900000000002,5,1,1,511,New Customers,Austria
+C100079,2,25,12528.91,5,3,4,534,Loyal Customers,France
+C100080,31,4,2014.7099999999998,2,1,1,211,Lost,Netherlands
+C100081,8,52,18848.11,4,5,5,455,Champions,Germany
+C100082,42,35,16173.28,1,4,4,144,At Risk,France
+C100083,6,11,2620.46,4,1,1,411,New Customers,Germany
+C100084,84,23,11118.12,1,3,3,133,Hibernating,Germany
+C100085,30,26,16906.87,2,3,5,235,Hibernating,Germany
+C100086,20,31,10684.52,2,4,3,243,At Risk,France
+C100087,16,34,15632.89,3,4,4,344,Loyal Customers,Austria
+C100088,17,5,1609.52,3,1,1,311,Needs Attention,Germany
+C100089,14,36,11087.31,3,4,3,343,Loyal Customers,Austria
+C100090,3,21,6596.59,5,3,2,532,Loyal Customers,Germany
+C100091,1,6,3747.8399999999997,5,1,1,511,New Customers,Netherlands
+C100092,9,20,3452.03,4,2,1,421,New Customers,Germany
+C100093,24,31,14035.23,2,4,4,244,At Risk,Germany
+C100094,63,36,14002.22,1,4,4,144,At Risk,Germany
+C100095,2,22,8783.68,5,3,3,533,Loyal Customers,Netherlands
+C100096,44,24,10683.869999999999,1,3,3,133,Hibernating,Germany
+C100097,2,41,22878.26,5,5,5,555,Champions,Germany
+C100098,4,25,11373.869999999999,5,3,3,533,Loyal Customers,Germany
+C100099,21,2,363.29,2,1,1,211,Lost,Belgium
+C100100,49,37,12119.81,1,4,4,144,At Risk,Poland
+C100101,1,30,11313.37,5,3,3,533,Loyal Customers,Netherlands
+C100102,23,14,9968.52,2,2,3,223,Hibernating,Germany
+C100103,10,42,17132.170000000002,4,5,5,455,Champions,Belgium
+C100104,2,5,1985.8999999999999,5,1,1,511,New Customers,France
+C100105,7,10,5337.25,4,1,2,412,New Customers,Netherlands
+C100106,2,4,934.34,5,1,1,511,New Customers,Germany
+C100107,31,5,2607.3,2,1,1,211,Lost,Germany
+C100108,15,44,23407.6,3,5,5,355,Loyal Customers,Germany
+C100109,22,33,12679.210000000001,2,4,4,244,At Risk,Poland
+C100110,45,28,10308.96,1,3,3,133,Hibernating,Austria
+C100111,23,18,5807.52,2,2,2,222,Lost,Germany
+C100112,30,6,2816.09,2,1,1,211,Lost,Germany
+C100113,118,8,1717.19,1,1,1,111,Lost,Netherlands
+C100114,9,17,10295.3,4,2,3,423,New Customers,Germany
+C100115,15,10,2702.7799999999997,3,1,1,311,Needs Attention,Poland
+C100116,18,14,7055.62,3,2,2,322,Needs Attention,France
+C100117,1,35,15943.65,5,4,4,544,Champions,Netherlands
+C100118,8,34,11765.869999999999,4,4,3,443,Loyal Customers,Germany
+C100119,45,19,10436.37,1,2,3,123,Hibernating,Netherlands
+C100120,15,40,23377.53,3,5,5,355,Loyal Customers,Netherlands
+C100121,7,13,4165.59,4,2,1,421,New Customers,Netherlands
+C100122,34,29,12435.24,1,3,4,134,Hibernating,Germany
+C100123,11,16,4958.82,3,2,2,322,Needs Attention,Germany
+C100124,20,25,12627.57,2,3,4,234,Hibernating,Germany
+C100125,42,12,5847.53,1,1,2,112,Lost,Austria
+C100126,17,5,1328.8,3,1,1,311,Needs Attention,Germany
+C100127,5,19,7687.34,4,2,2,422,New Customers,Germany
+C100128,7,24,8495.26,4,3,3,433,Loyal Customers,Germany
+C100129,2,49,22980.06,5,5,5,555,Champions,Netherlands
+C100130,17,12,4073.73,3,1,1,311,Needs Attention,Germany
+C100131,1,9,4024.9,5,1,1,511,New Customers,Poland
+C100132,14,17,5251.93,3,2,2,322,Needs Attention,Netherlands
+C100133,3,6,2132.29,5,1,1,511,New Customers,Germany
+C100134,17,12,3990.61,3,1,1,311,Needs Attention,Netherlands
+C100135,11,17,7549.91,3,2,2,322,Needs Attention,Germany
+C100136,2,26,16250.18,5,3,4,534,Loyal Customers,Belgium
+C100137,111,39,20514.6,1,5,5,155,At Risk,Austria
+C100138,15,49,24755.75,3,5,5,355,Loyal Customers,France
+C100139,10,43,19265.77,4,5,5,455,Champions,Germany
+C100140,8,31,15855.16,4,4,4,444,Champions,Austria
+C100141,11,8,4831.48,3,1,2,312,Needs Attention,Austria
+C100142,49,20,8479.58,1,2,3,123,Hibernating,Poland
+C100143,8,45,13401.32,4,5,4,454,Champions,Netherlands
+C100144,35,40,15619.88,1,5,4,154,At Risk,Austria
+C100146,8,3,896.91,4,1,1,411,New Customers,Germany
+C100147,3,35,13302.36,5,4,4,544,Champions,Austria
+C100148,12,15,4770.17,3,2,2,322,Needs Attention,Germany
+C100149,65,11,8118.66,1,1,2,112,Lost,Germany
+C100150,3,8,3960.94,5,1,1,511,New Customers,France
+C100151,5,7,5421.160000000001,4,1,2,412,New Customers,Poland
+C100152,20,17,5893.36,2,2,2,222,Lost,Germany
+C100153,8,28,15626.11,4,3,4,434,Loyal Customers,Austria
+C100154,26,19,6708.73,2,2,2,222,Lost,Germany
+C100155,1,31,16344.49,5,4,4,544,Champions,Netherlands
+C100156,16,41,14586.32,3,5,4,354,Loyal Customers,Germany
+C100157,32,25,15360.72,2,3,4,234,Hibernating,Netherlands
+C100158,15,19,10076.789999999999,3,2,3,323,Needs Attention,France
+C100159,5,21,7007.12,4,3,2,432,Loyal Customers,France
+C100160,32,36,14452.21,2,4,4,244,At Risk,Germany
+C100161,6,24,12585.380000000001,4,3,4,434,Loyal Customers,Poland
+C100162,5,53,27829.35,4,5,5,455,Champions,Germany
+C100163,37,23,15400.01,1,3,4,134,Hibernating,Germany
+C100164,48,15,11773.11,1,2,3,123,Hibernating,Austria
+C100165,44,5,794.97,1,1,1,111,Lost,Germany
+C100166,6,25,12207.11,4,3,4,434,Loyal Customers,France
+C100167,16,31,19487.21,3,4,5,345,Loyal Customers,France
+C100168,35,33,12769.039999999999,1,4,4,144,At Risk,Germany
+C100169,68,38,16289.960000000001,1,5,4,154,At Risk,Belgium
+C100170,5,31,13789.8,4,4,4,444,Champions,Germany
+C100171,12,42,13757.29,3,5,4,354,Loyal Customers,Austria
+C100172,14,37,14779.95,3,4,4,344,Loyal Customers,Germany
+C100173,45,29,8793.18,1,3,3,133,Hibernating,Poland
+C100174,10,18,6467.1,4,2,2,422,New Customers,Germany
+C100175,14,46,23474.06,3,5,5,355,Loyal Customers,Germany
+C100176,22,30,11523.18,2,3,3,233,Hibernating,Germany
+C100177,3,50,18743.27,5,5,5,555,Champions,Belgium
+C100178,78,25,10599.75,1,3,3,133,Hibernating,Poland
+C100179,44,15,6760.43,1,2,2,122,Lost,France
+C100180,37,50,21931.94,1,5,5,155,At Risk,Poland
+C100181,18,25,9391.31,3,3,3,333,Loyal Customers,Poland
+C100182,13,44,18129.38,3,5,5,355,Loyal Customers,Austria
+C100183,1,3,3589.88,5,1,1,511,New Customers,Germany
+C100184,10,12,3700.06,4,2,1,421,New Customers,France
+C100185,6,30,8915.93,4,3,3,433,Loyal Customers,Netherlands
+C100186,13,38,11743.49,3,5,3,353,Loyal Customers,Germany
+C100187,8,49,21417.4,4,5,5,455,Champions,Germany
+C100188,66,20,7138.43,1,2,2,122,Lost,France
+C100189,19,17,7474.22,2,2,2,222,Lost,Germany
+C100190,23,20,6558.03,2,2,2,222,Lost,Poland
+C100191,70,6,3025.44,1,1,1,111,Lost,Germany
+C100192,6,37,23101.71,4,4,5,445,Champions,Germany
+C100193,15,34,13342.74,3,4,4,344,Loyal Customers,France
+C100194,14,29,8131.12,3,3,2,332,Loyal Customers,Germany
+C100195,29,36,14770.23,2,4,4,244,At Risk,Germany
+C100196,4,3,916.6899999999998,5,1,1,511,New Customers,Netherlands
+C100197,9,41,21553.66,4,5,5,455,Champions,Poland
+C100198,8,26,11925.93,4,3,4,434,Loyal Customers,Germany
+C100199,8,24,10055.01,4,3,3,433,Loyal Customers,Germany
+C100200,31,46,17226.579999999998,2,5,5,255,At Risk,France
+C100201,17,20,11662.68,3,2,3,323,Needs Attention,Belgium
+C100202,84,23,9227.29,1,3,3,133,Hibernating,Austria
+C100203,11,39,16937.32,3,5,5,355,Loyal Customers,Germany
+C100204,17,42,14215.41,3,5,4,354,Loyal Customers,Germany
+C100205,12,42,19224.84,3,5,5,355,Loyal Customers,Germany
+C100206,28,50,19865.54,2,5,5,255,At Risk,Germany
+C100207,6,27,12846.16,4,3,4,434,Loyal Customers,Netherlands
+C100208,8,45,21192.25,4,5,5,455,Champions,Germany
+C100209,4,2,712.52,5,1,1,511,New Customers,Austria
+C100210,95,27,8347.03,1,3,3,133,Hibernating,Netherlands
+C100211,5,23,11252.9,4,3,3,433,Loyal Customers,Netherlands
+C100212,27,12,5781.14,2,2,2,222,Lost,Germany
+C100213,5,27,13047.89,4,3,4,434,Loyal Customers,France
+C100214,1,8,1858.99,5,1,1,511,New Customers,Netherlands
+C100215,2,39,18023.66,5,5,5,555,Champions,France
+C100216,1,46,20010.65,5,5,5,555,Champions,Germany
+C100217,45,29,13401.66,1,3,4,134,Hibernating,Germany
+C100218,8,48,22489.2,4,5,5,455,Champions,Poland
+C100219,16,28,11175.81,3,3,3,333,Loyal Customers,Germany
+C100220,1,41,14428.880000000001,5,5,4,554,Champions,Germany
+C100221,50,12,4820.1,1,2,2,122,Lost,Austria
+C100222,48,38,16183.47,1,5,4,154,At Risk,Netherlands
+C100223,10,8,2876.64,4,1,1,411,New Customers,Belgium
+C100224,4,18,6464.76,5,2,2,522,New Customers,Germany
+C100225,29,6,2353.27,2,1,1,211,Lost,Poland
+C100226,35,43,20120.54,1,5,5,155,At Risk,Germany
+C100227,5,4,511.23,4,1,1,411,New Customers,Austria
+C100228,9,17,4051.62,4,2,1,421,New Customers,Netherlands
+C100229,15,1,114.42,3,1,1,311,Needs Attention,Germany
+C100230,22,29,9985.67,2,3,3,233,Hibernating,Germany
+C100231,10,3,1329.8,4,1,1,411,New Customers,Germany
+C100232,2,27,11751.029999999999,5,3,3,533,Loyal Customers,Belgium
+C100233,3,43,13345.71,5,5,4,554,Champions,Netherlands
+C100234,3,30,12182.92,5,3,4,534,Loyal Customers,Poland
+C100235,69,40,18182.15,1,5,5,155,At Risk,France
+C100236,1,4,2210.83,5,1,1,511,New Customers,Austria
+C100237,7,32,14109.8,4,4,4,444,Champions,France
+C100238,31,40,25660.850000000002,2,5,5,255,At Risk,Germany
+C100239,22,16,4914.07,2,2,2,222,Lost,Germany
+C100240,1,31,12556.49,5,4,4,544,Champions,France
+C100241,7,42,16663.92,4,5,5,455,Champions,France
+C100242,28,11,3479.73,2,1,1,211,Lost,Germany
+C100243,8,5,2406.74,4,1,1,411,New Customers,Austria
+C100244,36,8,1174.92,1,1,1,111,Lost,Netherlands
+C100245,9,26,7655.79,4,3,2,432,Loyal Customers,Poland
+C100246,22,29,15225.33,2,3,4,234,Hibernating,Netherlands
+C100247,7,18,7576.5,4,2,2,422,New Customers,Germany
+C100248,4,26,13759.83,5,3,4,534,Loyal Customers,Germany
+C100249,5,36,15720.0,5,4,4,544,Champions,Germany
+C100250,44,32,14847.75,1,4,4,144,At Risk,Netherlands
+C100251,13,35,20070.48,3,4,5,345,Loyal Customers,Poland
+C100252,8,30,15443.22,4,3,4,434,Loyal Customers,Austria
+C100253,5,39,15444.800000000001,5,5,4,554,Champions,Germany
+C100254,8,43,23773.010000000002,4,5,5,455,Champions,Germany
+C100255,2,12,7318.12,5,2,2,522,New Customers,France
+C100256,52,30,8761.46,1,3,3,133,Hibernating,France
+C100257,24,27,14849.08,2,3,4,234,Hibernating,Germany
+C100258,53,26,11543.58,1,3,3,133,Hibernating,Germany
+C100259,18,22,13279.17,3,3,4,334,Loyal Customers,Netherlands
+C100260,6,16,7371.09,4,2,2,422,New Customers,Germany
+C100261,7,33,12298.64,4,4,4,444,Champions,France
+C100262,28,5,1650.4,2,1,1,211,Lost,Germany
+C100263,11,25,16776.42,3,3,5,335,Loyal Customers,Germany
+C100264,12,11,7191.639999999999,3,1,2,312,Needs Attention,Poland
+C100265,22,33,21559.68,2,4,5,245,At Risk,Germany
+C100266,11,48,25735.21,3,5,5,355,Loyal Customers,Germany
+C100267,5,16,6068.03,5,2,2,522,New Customers,Germany
+C100268,25,56,18615.09,2,5,5,255,At Risk,Germany
+C100269,12,15,9581.22,3,2,3,323,Needs Attention,Germany
+C100270,13,55,22033.23,3,5,5,355,Loyal Customers,Germany
+C100271,9,36,14228.4,4,4,4,444,Champions,Germany
+C100272,1,11,6274.81,5,1,2,512,New Customers,Germany
+C100273,8,4,1525.8999999999999,4,1,1,411,New Customers,Netherlands
+C100274,13,34,10566.83,3,4,3,343,Loyal Customers,Netherlands
+C100275,1,42,12552.18,5,5,4,554,Champions,Germany
+C100276,32,33,12919.61,2,4,4,244,At Risk,Germany
+C100277,4,6,2785.84,5,1,1,511,New Customers,Austria
+C100278,1,20,4510.05,5,2,2,522,New Customers,Poland
+C100279,11,46,12685.6,3,5,4,354,Loyal Customers,Poland
+C100280,35,25,9471.03,1,3,3,133,Hibernating,Germany
+C100281,7,45,24520.420000000002,4,5,5,455,Champions,Germany
+C100282,7,37,16419.71,4,4,5,445,Champions,Germany
+C100283,27,16,8609.55,2,2,3,223,Hibernating,Germany
+C100284,49,19,8124.21,1,2,2,122,Lost,Netherlands
+C100285,5,47,18498.04,5,5,5,555,Champions,Germany
+C100286,9,23,13233.41,4,3,4,434,Loyal Customers,Germany
+C100287,54,29,13707.23,1,3,4,134,Hibernating,Germany
+C100288,46,43,22556.5,1,5,5,155,At Risk,Austria
+C100289,22,27,8313.31,2,3,3,233,Hibernating,Germany
+C100290,19,48,13257.87,2,5,4,254,At Risk,France
+C100291,32,35,14311.4,2,4,4,244,At Risk,Germany
+C100292,18,6,2483.58,3,1,1,311,Needs Attention,Poland
+C100293,32,11,4980.2699999999995,2,1,2,212,Lost,Germany
+C100294,24,35,19190.35,2,4,5,245,At Risk,Poland
+C100295,35,10,4040.79,1,1,1,111,Lost,Poland
+C100296,15,17,7905.76,3,2,2,322,Needs Attention,Belgium
+C100297,11,9,2985.91,3,1,1,311,Needs Attention,France
+C100298,14,16,4733.72,3,2,2,322,Needs Attention,France
+C100299,12,36,11788.460000000001,3,4,3,343,Loyal Customers,Netherlands
+C100300,19,23,10740.24,2,3,3,233,Hibernating,France
+C100301,16,29,9872.800000000001,3,3,3,333,Loyal Customers,Germany
+C100302,39,11,2974.31,1,1,1,111,Lost,Austria
+C100303,28,34,16949.71,2,4,5,245,At Risk,Austria
+C100304,3,21,8201.47,5,3,3,533,Loyal Customers,Poland
+C100305,5,37,19383.63,5,4,5,545,Champions,Austria
+C100306,8,33,18214.85,4,4,5,445,Champions,Germany
+C100307,43,42,13147.68,1,5,4,154,At Risk,Netherlands
+C100308,26,42,14661.39,2,5,4,254,At Risk,Germany
+C100309,24,6,3054.13,2,1,1,211,Lost,Germany
+C100310,7,36,13559.36,4,4,4,444,Champions,Austria
+C100311,13,13,2847.0,3,2,1,321,Needs Attention,Germany
+C100312,38,43,15186.05,1,5,4,154,At Risk,Germany
+C100313,1,12,5359.6,5,2,2,522,New Customers,Germany
+C100314,1,32,12188.98,5,4,4,544,Champions,Germany
+C100315,37,17,8903.04,1,2,3,123,Hibernating,Germany
+C100316,8,36,7957.29,4,4,2,442,Loyal Customers,Germany
+C100317,35,18,4089.29,1,2,1,121,Lost,Netherlands
+C100318,69,26,9141.71,1,3,3,133,Hibernating,Germany
+C100319,21,25,17191.23,2,3,5,235,Hibernating,Belgium
+C100320,28,30,14645.17,2,3,4,234,Hibernating,Poland
+C100321,6,18,6939.97,4,2,2,422,New Customers,Austria
+C100322,13,7,4012.26,3,1,1,311,Needs Attention,Germany
+C100323,4,25,11949.6,5,3,4,534,Loyal Customers,Austria
+C100324,1,34,9238.92,5,4,3,543,Loyal Customers,Poland
+C100325,2,43,14484.53,5,5,4,554,Champions,Netherlands
+C100326,12,32,10864.210000000001,3,4,3,343,Loyal Customers,France
+C100327,7,43,17468.76,4,5,5,455,Champions,Austria
+C100328,7,46,25465.4,4,5,5,455,Champions,Netherlands
+C100329,4,3,1827.53,5,1,1,511,New Customers,Germany
+C100330,15,43,11632.14,3,5,3,353,Loyal Customers,France
+C100331,12,25,9605.81,3,3,3,333,Loyal Customers,Germany
+C100332,22,9,7575.07,2,1,2,212,Lost,Netherlands
+C100333,7,6,1306.47,4,1,1,411,New Customers,Poland
+C100334,44,40,17859.67,1,5,5,155,At Risk,Germany
+C100335,60,45,15209.24,1,5,4,154,At Risk,Netherlands
+C100336,3,34,14719.44,5,4,4,544,Champions,Germany
+C100337,25,24,8639.23,2,3,3,233,Hibernating,France
+C100338,5,4,911.57,5,1,1,511,New Customers,Germany
+C100339,14,31,12692.59,3,4,4,344,Loyal Customers,Poland
+C100340,7,40,19180.75,4,5,5,455,Champions,Germany
+C100341,1,35,17362.4,5,4,5,545,Champions,Belgium
+C100342,28,10,4303.5599999999995,2,1,1,211,Lost,France
+C100343,21,38,16663.670000000002,2,5,5,255,At Risk,Netherlands
+C100344,11,21,8468.71,3,3,3,333,Loyal Customers,France
+C100345,20,36,12104.62,2,4,4,244,At Risk,France
+C100346,67,35,10656.63,1,4,3,143,At Risk,Belgium
+C100347,5,10,5157.82,5,1,2,512,New Customers,Germany
+C100348,24,48,17144.54,2,5,5,255,At Risk,Netherlands
+C100349,19,42,16667.47,2,5,5,255,At Risk,Germany
+C100350,11,9,5769.7300000000005,3,1,2,312,Needs Attention,Netherlands
+C100351,2,13,4250.75,5,2,1,521,New Customers,Germany
+C100352,29,42,18365.22,2,5,5,255,At Risk,Austria
+C100353,1,24,9169.210000000001,5,3,3,533,Loyal Customers,Netherlands
+C100354,11,3,441.19,3,1,1,311,Needs Attention,Austria
+C100355,3,31,14642.39,5,4,4,544,Champions,Austria
+C100356,37,23,5957.61,1,3,2,132,Hibernating,France
+C100357,12,29,13059.5,3,3,4,334,Loyal Customers,France
+C100358,8,24,12188.44,4,3,4,434,Loyal Customers,Austria
+C100359,43,44,21727.51,1,5,5,155,At Risk,Netherlands
+C100360,19,12,3048.74,2,2,1,221,Lost,Poland
+C100361,7,4,1754.8600000000001,4,1,1,411,New Customers,Germany
+C100362,34,42,15381.08,1,5,4,154,At Risk,Germany
+C100363,26,18,5676.33,2,2,2,222,Lost,Germany
+C100364,16,14,3249.82,3,2,1,321,Needs Attention,Netherlands
+C100365,1,19,14134.07,5,2,4,524,New Customers,Germany
+C100366,42,30,9146.78,1,4,3,143,At Risk,France
+C100367,10,24,6988.9400000000005,4,3,2,432,Loyal Customers,Netherlands
+C100368,73,7,3361.3399999999997,1,1,1,111,Lost,Germany
+C100369,6,46,19061.24,4,5,5,455,Champions,Poland
+C100370,5,12,3181.26,5,2,1,521,New Customers,France
+C100371,8,3,1174.0900000000001,4,1,1,411,New Customers,Germany
+C100372,21,25,12175.45,2,3,4,234,Hibernating,Germany
+C100373,59,31,19687.72,1,4,5,145,At Risk,Germany
+C100374,15,19,6974.03,3,2,2,322,Needs Attention,Germany
+C100375,11,35,15638.67,3,4,4,344,Loyal Customers,Germany
+C100376,15,8,1996.97,3,1,1,311,Needs Attention,Poland
+C100377,25,28,9539.94,2,3,3,233,Hibernating,Germany
+C100378,29,42,26555.69,2,5,5,255,At Risk,Germany
+C100379,4,13,4831.92,5,2,2,522,New Customers,France
+C100380,10,22,7760.92,4,3,2,432,Loyal Customers,Austria
+C100381,5,13,4900.99,5,2,2,522,New Customers,Poland
+C100382,2,46,18335.68,5,5,5,555,Champions,France
+C100383,2,10,4011.74,5,1,1,511,New Customers,Austria
+C100384,4,21,9314.69,5,3,3,533,Loyal Customers,Germany
+C100385,27,10,2513.25,2,1,1,211,Lost,Belgium
+C100386,46,5,1733.92,1,1,1,111,Lost,Netherlands
+C100387,19,41,15100.09,3,5,4,354,Loyal Customers,Belgium
+C100388,21,35,15114.63,2,4,4,244,At Risk,Germany
+C100389,28,4,1493.6599999999999,2,1,1,211,Lost,Poland
+C100390,3,26,10070.28,5,3,3,533,Loyal Customers,Netherlands
+C100391,8,27,9669.97,4,3,3,433,Loyal Customers,Germany
+C100392,28,31,10644.45,2,4,3,243,At Risk,Netherlands
+C100393,6,22,9625.33,4,3,3,433,Loyal Customers,Netherlands
+C100394,4,13,5529.17,5,2,2,522,New Customers,Germany
+C100395,62,48,23275.88,1,5,5,155,At Risk,Austria
+C100396,12,22,11133.220000000001,3,3,3,333,Loyal Customers,France
+C100397,24,1,164.06,2,1,1,211,Lost,Germany
+C100398,9,32,11820.97,4,4,3,443,Loyal Customers,Austria
+C100399,22,33,12303.15,2,4,4,244,At Risk,Germany
+C100400,48,5,3525.9100000000003,1,1,1,111,Lost,Germany
+C100401,7,41,15216.77,4,5,4,454,Champions,Poland
+C100402,4,34,13159.66,5,4,4,544,Champions,France
+C100403,18,32,11774.69,3,4,3,343,Loyal Customers,Germany
+C100404,9,14,5182.15,4,2,2,422,New Customers,Belgium
+C100405,9,55,24384.9,4,5,5,455,Champions,Poland
+C100406,14,30,11595.89,3,4,3,343,Loyal Customers,Germany
+C100407,7,48,23895.76,4,5,5,455,Champions,France
+C100408,46,7,5045.400000000001,1,1,2,112,Lost,Germany
+C100409,12,16,8881.49,3,2,3,323,Needs Attention,Belgium
+C100410,5,24,6896.04,5,3,2,532,Loyal Customers,Netherlands
+C100411,1,27,12103.4,5,3,4,534,Loyal Customers,Netherlands
+C100412,27,33,16482.2,2,4,5,245,At Risk,Germany
+C100413,37,5,3198.46,1,1,1,111,Lost,Poland
+C100414,4,21,7831.76,5,3,2,532,Loyal Customers,Germany
+C100415,6,31,11160.07,4,4,3,443,Loyal Customers,Germany
+C100416,46,24,9761.31,1,3,3,133,Hibernating,Germany
+C100417,21,19,5684.48,2,2,2,222,Lost,France
+C100418,6,17,8369.47,4,2,3,423,New Customers,Germany
+C100419,98,23,11661.34,1,3,3,133,Hibernating,Poland
+C100420,5,32,19823.2,5,4,5,545,Champions,Netherlands
+C100421,6,17,5612.92,4,2,2,422,New Customers,Germany
+C100422,32,12,3182.38,2,2,1,221,Lost,Germany
+C100423,7,30,15975.77,4,4,4,444,Champions,Germany
+C100424,21,39,17627.61,2,5,5,255,At Risk,Netherlands
+C100425,33,29,10035.25,2,3,3,233,Hibernating,France
+C100426,25,23,10940.0,2,3,3,233,Hibernating,Germany
+C100427,20,2,701.23,2,1,1,211,Lost,Poland
+C100428,29,19,4079.7200000000003,2,2,1,221,Lost,Germany
+C100429,40,26,9286.38,1,3,3,133,Hibernating,France
+C100430,24,25,8805.84,2,3,3,233,Hibernating,Poland
+C100431,4,33,18784.31,5,4,5,545,Champions,France
+C100432,12,53,25402.100000000002,3,5,5,355,Loyal Customers,Netherlands
+C100433,76,11,4755.74,1,1,2,112,Lost,France
+C100434,7,5,1099.25,4,1,1,411,New Customers,Germany
+C100435,19,8,2622.76,3,1,1,311,Needs Attention,Germany
+C100436,13,22,9332.76,3,3,3,333,Loyal Customers,Germany
+C100437,12,52,18945.82,3,5,5,355,Loyal Customers,Austria
+C100438,10,1,346.81,4,1,1,411,New Customers,France
+C100439,35,23,13392.62,1,3,4,134,Hibernating,Netherlands
+C100440,14,44,17640.8,3,5,5,355,Loyal Customers,Poland
+C100441,6,8,3742.74,4,1,1,411,New Customers,Germany
+C100442,21,15,8767.61,2,2,3,223,Hibernating,France
+C100443,36,11,4979.54,1,1,2,112,Lost,Germany
+C100444,25,37,21769.260000000002,2,4,5,245,At Risk,Germany
+C100446,10,23,7681.18,4,3,2,432,Loyal Customers,Belgium
+C100447,36,21,7122.34,1,3,2,132,Hibernating,Netherlands
+C100448,8,19,6773.58,4,2,2,422,New Customers,Germany
+C100449,27,26,10222.68,2,3,3,233,Hibernating,Netherlands
+C100450,10,41,14426.460000000001,4,5,4,454,Champions,Germany
+C100451,38,38,17649.739999999998,1,5,5,155,At Risk,Poland
+C100452,24,35,21097.14,2,4,5,245,At Risk,Netherlands
+C100453,31,2,1058.78,2,1,1,211,Lost,Germany
+C100454,20,16,6492.6,2,2,2,222,Lost,Germany
+C100455,16,35,16630.89,3,4,5,345,Loyal Customers,Germany
+C100456,71,8,4317.360000000001,1,1,1,111,Lost,Belgium
+C100457,11,17,7682.01,3,2,2,322,Needs Attention,Austria
+C100458,14,32,16536.25,3,4,5,345,Loyal Customers,France
+C100459,8,31,20555.99,4,4,5,445,Champions,Netherlands
+C100460,29,8,3649.3199999999997,2,1,1,211,Lost,Netherlands
+C100461,30,23,11183.69,2,3,3,233,Hibernating,Germany
+C100462,8,33,11379.47,4,4,3,443,Loyal Customers,Belgium
+C100463,8,11,2521.37,4,1,1,411,New Customers,Germany
+C100464,17,24,9442.78,3,3,3,333,Loyal Customers,Netherlands
+C100465,6,22,7410.59,4,3,2,432,Loyal Customers,Netherlands
+C100466,22,10,5119.15,2,1,2,212,Lost,Netherlands
+C100467,5,9,4429.2,5,1,2,512,New Customers,Belgium
+C100468,21,36,15222.02,2,4,4,244,At Risk,Germany
+C100469,7,25,9847.34,4,3,3,433,Loyal Customers,Austria
+C100470,11,43,17745.52,3,5,5,355,Loyal Customers,Germany
+C100471,2,20,7496.87,5,2,2,522,New Customers,Austria
+C100472,2,38,14605.59,5,5,4,554,Champions,Germany
+C100473,76,26,11564.71,1,3,3,133,Hibernating,Germany
+C100474,1,20,6780.99,5,2,2,522,New Customers,Germany
+C100475,2,36,16882.11,5,4,5,545,Champions,Germany
+C100476,9,23,6814.83,4,3,2,432,Loyal Customers,Germany
+C100477,1,26,9327.53,5,3,3,533,Loyal Customers,Netherlands
+C100478,6,40,21049.59,4,5,5,455,Champions,Netherlands
+C100479,19,46,19022.9,3,5,5,355,Loyal Customers,Germany
+C100480,71,6,3473.99,1,1,1,111,Lost,Germany
+C100481,53,51,22617.29,1,5,5,155,At Risk,Germany
+C100482,14,38,9516.539999999999,3,5,3,353,Loyal Customers,Netherlands
+C100483,11,21,7764.27,3,3,2,332,Loyal Customers,Germany
+C100484,18,38,11547.65,3,5,3,353,Loyal Customers,Germany
+C100485,48,12,7503.32,1,2,2,122,Lost,Germany
+C100486,22,12,6847.18,2,2,2,222,Lost,Austria
+C100487,6,24,8017.93,4,3,2,432,Loyal Customers,Germany
+C100488,13,36,17001.64,3,4,5,345,Loyal Customers,Netherlands
+C100489,5,36,11874.95,5,4,4,544,Champions,Austria
+C100490,14,9,2521.9,3,1,1,311,Needs Attention,Netherlands
+C100491,10,37,17525.87,4,4,5,445,Champions,Netherlands
+C100492,28,14,6785.74,2,2,2,222,Lost,Netherlands
+C100493,15,32,18958.4,3,4,5,345,Loyal Customers,Germany
+C100494,36,53,21119.18,1,5,5,155,At Risk,France
+C100495,29,23,5497.12,2,3,2,232,Hibernating,Austria
+C100496,27,3,890.9700000000001,2,1,1,211,Lost,Germany
+C100497,11,8,3277.2200000000003,3,1,1,311,Needs Attention,Netherlands
+C100498,25,12,3634.2200000000003,2,2,1,221,Lost,Germany
+C100499,3,39,16952.08,5,5,5,555,Champions,Austria
+C100500,18,8,3034.9300000000003,3,1,1,311,Needs Attention,France
+C100501,53,20,11720.27,1,2,3,123,Hibernating,Poland
+C100502,12,39,18254.19,3,5,5,355,Loyal Customers,Poland
+C100503,29,49,21715.19,2,5,5,255,At Risk,Austria
+C100504,60,7,3897.14,1,1,1,111,Lost,Austria
+C100505,5,28,13412.03,5,3,4,534,Loyal Customers,France
+C100506,10,16,4728.31,4,2,2,422,New Customers,Germany
+C100507,2,50,20723.48,5,5,5,555,Champions,France
+C100508,49,37,15942.609999999999,1,4,4,144,At Risk,Austria
+C100509,19,30,13537.16,3,4,4,344,Loyal Customers,Germany
+C100510,26,29,11155.88,2,3,3,233,Hibernating,Germany
+C100511,4,16,13275.15,5,2,4,524,New Customers,Poland
+C100512,14,9,2413.68,3,1,1,311,Needs Attention,Germany
+C100513,68,2,1775.8300000000002,1,1,1,111,Lost,Germany
+C100514,15,13,7266.0199999999995,3,2,2,322,Needs Attention,Germany
+C100515,21,46,18383.53,2,5,5,255,At Risk,Germany
+C100516,8,4,1064.58,4,1,1,411,New Customers,Germany
+C100517,5,24,9634.28,5,3,3,533,Loyal Customers,France
+C100518,28,23,9127.24,2,3,3,233,Hibernating,Germany
+C100519,67,10,4911.179999999999,1,1,2,112,Lost,France
+C100520,3,15,5527.72,5,2,2,522,New Customers,Poland
+C100521,19,2,1169.17,3,1,1,311,Needs Attention,Germany
+C100522,10,25,10056.36,4,3,3,433,Loyal Customers,Germany
+C100523,52,19,6010.66,1,2,2,122,Lost,Netherlands
+C100524,51,7,3772.73,1,1,1,111,Lost,Germany
+C100525,17,41,19589.83,3,5,5,355,Loyal Customers,Germany
+C100526,22,37,13159.85,2,4,4,244,At Risk,Belgium
+C100527,17,19,10008.94,3,2,3,323,Needs Attention,Belgium
+C100528,9,42,19076.17,4,5,5,455,Champions,France
+C100529,4,24,9549.11,5,3,3,533,Loyal Customers,Germany
+C100530,24,13,5629.139999999999,2,2,2,222,Lost,Netherlands
+C100531,3,3,1633.16,5,1,1,511,New Customers,Netherlands
+C100532,11,32,17659.93,3,4,5,345,Loyal Customers,Germany
+C100533,35,36,14405.1,1,4,4,144,At Risk,Netherlands
+C100534,9,23,10620.619999999999,4,3,3,433,Loyal Customers,Germany
+C100535,22,18,6953.94,2,2,2,222,Lost,Germany
+C100536,2,18,10234.44,5,2,3,523,New Customers,Austria
+C100537,55,41,13543.54,1,5,4,154,At Risk,Germany
+C100538,43,14,12101.25,1,2,4,124,Hibernating,Germany
+C100539,28,18,9452.34,2,2,3,223,Hibernating,France
+C100540,11,17,6078.79,3,2,2,322,Needs Attention,Belgium
+C100541,12,11,4734.89,3,1,2,312,Needs Attention,Austria
+C100542,11,4,1119.61,3,1,1,311,Needs Attention,France
+C100543,7,25,10943.98,4,3,3,433,Loyal Customers,Belgium
+C100544,4,35,16883.739999999998,5,4,5,545,Champions,Germany
+C100545,5,29,13886.8,5,3,4,534,Loyal Customers,Germany
+C100546,27,42,16129.960000000001,2,5,4,254,At Risk,Germany
+C100547,68,1,1770.08,1,1,1,111,Lost,Germany
+C100548,1,12,6936.78,5,2,2,522,New Customers,France
+C100549,12,10,5544.38,3,1,2,312,Needs Attention,Germany
+C100550,22,32,11736.98,2,4,3,243,At Risk,Austria
+C100551,35,31,12231.9,1,4,4,144,At Risk,Germany
+C100552,12,14,6075.03,3,2,2,322,Needs Attention,Germany
+C100553,66,24,10216.11,1,3,3,133,Hibernating,Poland
+C100554,11,19,7132.54,3,2,2,322,Needs Attention,Germany
+C100555,15,32,11232.54,3,4,3,343,Loyal Customers,Germany
+C100556,3,29,22158.48,5,3,5,535,Loyal Customers,Germany
+C100557,15,18,11834.4,3,2,3,323,Needs Attention,Austria
+C100558,7,21,8065.27,4,3,2,432,Loyal Customers,Netherlands
+C100559,70,17,4821.67,1,2,2,122,Lost,Austria
+C100560,8,8,3797.65,4,1,1,411,New Customers,Germany
+C100561,38,37,17317.95,1,4,5,145,At Risk,Germany
+C100562,4,23,10696.62,5,3,3,533,Loyal Customers,Poland
+C100563,7,8,1787.95,4,1,1,411,New Customers,Netherlands
+C100564,7,3,938.21,4,1,1,411,New Customers,Netherlands
+C100565,3,10,6085.23,5,1,2,512,New Customers,Netherlands
+C100566,16,37,16209.53,3,4,4,344,Loyal Customers,France
+C100567,26,15,4356.47,2,2,2,222,Lost,Germany
+C100568,25,5,3394.1,2,1,1,211,Lost,Germany
+C100569,11,4,5605.08,3,1,2,312,Needs Attention,Austria
+C100570,18,39,18936.35,3,5,5,355,Loyal Customers,Germany
+C100571,13,22,8702.38,3,3,3,333,Loyal Customers,Poland
+C100572,9,1,742.53,4,1,1,411,New Customers,Austria
+C100573,50,12,3964.31,1,2,1,121,Lost,France
+C100574,12,36,10010.08,3,4,3,343,Loyal Customers,Poland
+C100575,32,16,8576.8,2,2,3,223,Hibernating,Austria
+C100576,36,37,17247.35,1,4,5,145,At Risk,Poland
+C100577,12,25,7852.34,3,3,2,332,Loyal Customers,Netherlands
+C100578,17,23,7461.389999999999,3,3,2,332,Loyal Customers,Poland
+C100579,69,25,10983.98,1,3,3,133,Hibernating,Germany
+C100580,3,16,6112.16,5,2,2,522,New Customers,Austria
+C100581,2,35,14974.69,5,4,4,544,Champions,Austria
+C100582,35,20,5348.66,1,2,2,122,Lost,Germany
+C100583,52,21,6224.2300000000005,1,3,2,132,Hibernating,Germany
+C100584,4,19,3911.21,5,2,1,521,New Customers,Poland
+C100585,25,26,11985.01,2,3,4,234,Hibernating,Netherlands
+C100586,1,41,16428.58,5,5,5,555,Champions,Germany
+C100587,12,35,17926.8,3,4,5,345,Loyal Customers,Germany
+C100588,14,23,6622.0199999999995,3,3,2,332,Loyal Customers,Germany
+C100589,34,18,5544.01,1,2,2,122,Lost,Germany
+C100590,49,26,8853.74,1,3,3,133,Hibernating,Poland
+C100591,2,33,9287.14,5,4,3,543,Loyal Customers,Germany
+C100592,50,34,12369.16,1,4,4,144,At Risk,Germany
+C100593,2,38,14604.94,5,5,4,554,Champions,Netherlands
+C100594,48,15,5605.44,1,2,2,122,Lost,Germany
+C100595,11,15,4620.51,3,2,2,322,Needs Attention,Germany
+C100596,68,33,9393.84,1,4,3,143,At Risk,Netherlands
+C100597,89,5,1225.06,1,1,1,111,Lost,Netherlands
+C100598,10,16,7820.44,4,2,2,422,New Customers,Belgium
+C100599,14,41,22367.14,3,5,5,355,Loyal Customers,Netherlands
+C100600,37,30,12181.75,1,4,4,144,At Risk,Austria
+C100601,43,44,15846.53,1,5,4,154,At Risk,France
+C100602,48,44,14663.44,1,5,4,154,At Risk,Poland
+C100603,17,31,7719.0,3,4,2,342,Loyal Customers,France
+C100604,29,20,7740.13,2,2,2,222,Lost,Belgium
+C100605,1,8,4326.53,5,1,1,511,New Customers,France
+C100606,54,41,17618.7,1,5,5,155,At Risk,Poland
+C100607,20,11,2752.8,2,1,1,211,Lost,Germany
+C100608,10,37,16793.86,4,4,5,445,Champions,France
+C100609,9,37,23945.36,4,4,5,445,Champions,Germany
+C100610,19,15,11432.47,3,2,3,323,Needs Attention,Austria
+C100611,20,11,1894.68,2,1,1,211,Lost,Netherlands
+C100612,31,19,10169.26,2,2,3,223,Hibernating,Belgium
+C100613,26,44,22147.78,2,5,5,255,At Risk,Belgium
+C100614,7,39,12526.83,4,5,4,454,Champions,Germany
+C100615,6,33,8725.86,4,4,3,443,Loyal Customers,France
+C100616,3,22,11435.32,5,3,3,533,Loyal Customers,France
+C100617,2,1,1027.56,5,1,1,511,New Customers,Germany
+C100618,41,33,16700.37,1,4,5,145,At Risk,Germany
+C100619,78,42,16499.829999999998,1,5,5,155,At Risk,Germany
+C100620,16,4,2089.46,3,1,1,311,Needs Attention,France
+C100621,19,37,20982.97,3,4,5,345,Loyal Customers,Austria
+C100622,13,37,17686.98,3,4,5,345,Loyal Customers,Belgium
+C100623,34,35,14026.34,1,4,4,144,At Risk,Austria
+C100624,9,29,8265.28,4,3,3,433,Loyal Customers,Belgium
+C100625,10,23,7684.5,4,3,2,432,Loyal Customers,Germany
+C100626,63,7,4012.97,1,1,1,111,Lost,France
+C100627,7,5,1285.47,4,1,1,411,New Customers,Germany
+C100628,18,27,5933.96,3,3,2,332,Loyal Customers,Austria
+C100629,34,1,75.61,1,1,1,111,Lost,France
+C100630,2,25,11124.86,5,3,3,533,Loyal Customers,Poland
+C100631,6,46,21129.36,4,5,5,455,Champions,France
+C100632,11,6,3164.1400000000003,3,1,1,311,Needs Attention,Germany
+C100633,8,38,17745.91,4,5,5,455,Champions,Germany
+C100634,50,17,4883.79,1,2,2,122,Lost,Germany
+C100635,8,15,6007.24,4,2,2,422,New Customers,Germany
+C100636,24,38,17382.03,2,5,5,255,At Risk,Netherlands
+C100637,36,39,23050.5,1,5,5,155,At Risk,Netherlands
+C100638,23,32,11781.13,2,4,3,243,At Risk,France
+C100639,1,11,6730.21,5,1,2,512,New Customers,Poland
+C100640,21,38,11002.75,2,5,3,253,At Risk,France
+C100641,35,16,5582.84,1,2,2,122,Lost,France
+C100642,48,24,7505.09,1,3,2,132,Hibernating,Germany
+C100643,19,48,23089.07,3,5,5,355,Loyal Customers,Germany
+C100644,37,16,6378.679999999999,1,2,2,122,Lost,Netherlands
+C100645,20,7,2300.86,2,1,1,211,Lost,Poland
+C100646,3,26,6470.38,5,3,2,532,Loyal Customers,Germany
+C100647,15,39,15594.52,3,5,4,354,Loyal Customers,Austria
+C100648,10,38,18599.39,4,5,5,455,Champions,Netherlands
+C100649,12,28,11805.85,3,3,3,333,Loyal Customers,Germany
+C100650,17,18,6997.139999999999,3,2,2,322,Needs Attention,Germany
+C100651,25,13,4519.36,2,2,2,222,Lost,Poland
+C100652,12,30,11262.31,3,4,3,343,Loyal Customers,Netherlands
+C100653,29,20,5677.38,2,2,2,222,Lost,Germany
+C100654,1,32,8286.18,5,4,3,543,Loyal Customers,Poland
+C100655,13,14,4920.360000000001,3,2,2,322,Needs Attention,Germany
+C100656,17,10,4354.55,3,1,2,312,Needs Attention,Poland
+C100657,1,19,6066.13,5,2,2,522,New Customers,Germany
+C100658,8,41,15604.85,4,5,4,454,Champions,Netherlands
+C100659,37,1,2360.57,1,1,1,111,Lost,Germany
+C100660,10,40,24760.49,4,5,5,455,Champions,Germany
+C100661,18,1,293.93,3,1,1,311,Needs Attention,Poland
+C100662,24,46,19071.31,2,5,5,255,At Risk,Germany
+C100663,22,19,13689.58,2,2,4,224,Hibernating,Germany
+C100664,57,32,10525.4,1,4,3,143,At Risk,Germany
+C100665,32,47,24796.44,2,5,5,255,At Risk,Netherlands
+C100666,73,11,1941.74,1,1,1,111,Lost,France
+C100667,81,12,3540.89,1,2,1,121,Lost,Belgium
+C100668,1,41,9887.460000000001,5,5,3,553,Loyal Customers,Germany
+C100670,6,44,13223.41,4,5,4,454,Champions,Germany
+C100671,65,33,12518.12,1,4,4,144,At Risk,Netherlands
+C100672,1,37,12403.01,5,4,4,544,Champions,Belgium
+C100673,28,18,10436.48,2,2,3,223,Hibernating,Netherlands
+C100674,55,40,22710.95,1,5,5,155,At Risk,Netherlands
+C100675,77,23,12796.63,1,3,4,134,Hibernating,Germany
+C100676,21,32,18400.14,2,4,5,245,At Risk,Poland
+C100677,7,33,14809.710000000001,4,4,4,444,Champions,Austria
+C100678,37,31,10405.8,1,4,3,143,At Risk,Germany
+C100679,21,17,7441.95,2,2,2,222,Lost,Germany
+C100680,33,11,3030.23,2,1,1,211,Lost,Germany
+C100681,5,34,18292.75,5,4,5,545,Champions,Germany
+C100682,8,36,11702.15,4,4,3,443,Loyal Customers,Germany
+C100683,9,13,3822.17,4,2,1,421,New Customers,Austria
+C100684,28,19,8785.03,2,2,3,223,Hibernating,Netherlands
+C100685,79,9,3935.19,1,1,1,111,Lost,Germany
+C100686,41,3,386.38,1,1,1,111,Lost,Germany
+C100687,30,15,5173.75,2,2,2,222,Lost,Belgium
+C100688,73,4,1874.13,1,1,1,111,Lost,France
+C100689,17,17,8469.11,3,2,3,323,Needs Attention,Austria
+C100690,5,34,11174.789999999999,5,4,3,543,Loyal Customers,Germany
+C100691,7,27,9595.93,4,3,3,433,Loyal Customers,Poland
+C100692,1,26,13161.56,5,3,4,534,Loyal Customers,Germany
+C100693,22,16,6734.05,2,2,2,222,Lost,Germany
+C100694,13,16,5692.02,3,2,2,322,Needs Attention,Poland
+C100695,4,12,2552.21,5,2,1,521,New Customers,Austria
+C100696,6,35,25124.46,4,4,5,445,Champions,France
+C100697,31,20,9407.17,2,2,3,223,Hibernating,Netherlands
+C100698,4,47,21282.47,5,5,5,555,Champions,Netherlands
+C100699,12,6,1399.73,3,1,1,311,Needs Attention,Germany
+C100700,1,47,25801.27,5,5,5,555,Champions,Germany
+C100701,6,50,26695.93,4,5,5,455,Champions,Germany
+C100702,13,17,7519.17,3,2,2,322,Needs Attention,Germany
+C100703,20,8,4902.59,2,1,2,212,Lost,Poland
+C100704,34,3,605.0699999999999,1,1,1,111,Lost,Germany
+C100705,21,34,15344.04,2,4,4,244,At Risk,Austria
+C100706,1,37,20446.09,5,4,5,545,Champions,France
+C100707,10,39,22838.25,4,5,5,455,Champions,France
+C100708,2,30,9670.11,5,4,3,543,Loyal Customers,Germany
+C100709,10,21,11461.449999999999,4,3,3,433,Loyal Customers,Austria
+C100710,18,33,17481.59,3,4,5,345,Loyal Customers,Belgium
+C100711,23,33,12959.66,2,4,4,244,At Risk,Netherlands
+C100712,3,28,14999.72,5,3,4,534,Loyal Customers,France
+C100713,3,32,8815.76,5,4,3,543,Loyal Customers,Poland
+C100714,4,29,7638.45,5,3,2,532,Loyal Customers,France
+C100715,3,39,19266.61,5,5,5,555,Champions,Germany
+C100716,37,41,12243.7,1,5,4,154,At Risk,Austria
+C100717,45,20,8690.27,1,2,3,123,Hibernating,Germany
+C100718,39,16,6377.49,1,2,2,122,Lost,Netherlands
+C100719,15,8,1938.54,3,1,1,311,Needs Attention,Belgium
+C100720,7,41,14211.09,4,5,4,454,Champions,Austria
+C100721,7,30,12092.7,4,4,4,444,Champions,Germany
+C100722,40,25,8753.77,1,3,3,133,Hibernating,Germany
+C100723,68,14,4100.35,1,2,1,121,Lost,Belgium
+C100724,26,16,7703.33,2,2,2,222,Lost,Germany
+C100725,45,9,1948.24,1,1,1,111,Lost,Germany
+C100726,6,32,19913.41,4,4,5,445,Champions,Germany
+C100727,3,45,24081.38,5,5,5,555,Champions,Germany
+C100728,18,43,17160.76,3,5,5,355,Loyal Customers,Austria
+C100729,5,38,11723.0,5,5,3,553,Loyal Customers,Austria
+C100730,15,48,20957.25,3,5,5,355,Loyal Customers,Germany
+C100731,2,7,3122.09,5,1,1,511,New Customers,Germany
+C100732,1,38,12008.779999999999,5,5,4,554,Champions,Germany
+C100733,29,12,4124.81,2,2,1,221,Lost,Germany
+C100734,10,16,10497.24,4,2,3,423,New Customers,Germany
+C100735,11,26,12382.92,4,3,4,434,Loyal Customers,Netherlands
+C100736,3,29,14369.34,5,3,4,534,Loyal Customers,Germany
+C100737,61,8,4679.42,1,1,2,112,Lost,Germany
+C100738,6,43,22621.84,4,5,5,455,Champions,Germany
+C100739,36,32,15382.880000000001,1,4,4,144,At Risk,Germany
+C100740,18,27,8357.25,3,3,3,333,Loyal Customers,Germany
+C100741,22,26,14899.0,2,3,4,234,Hibernating,Germany
+C100742,3,21,12970.460000000001,5,3,4,534,Loyal Customers,Poland
+C100743,63,12,4818.13,1,2,2,122,Lost,Germany
+C100744,4,20,7427.56,5,2,2,522,New Customers,Austria
+C100745,19,32,12569.09,3,4,4,344,Loyal Customers,Austria
+C100746,62,31,12800.529999999999,1,4,4,144,At Risk,Germany
+C100747,21,18,6944.14,2,2,2,222,Lost,Germany
+C100748,15,39,16265.31,3,5,4,354,Loyal Customers,France
+C100749,6,26,11927.66,4,3,4,434,Loyal Customers,Poland
+C100750,34,19,7253.9800000000005,1,2,2,122,Lost,Germany
+C100751,7,16,6949.42,4,2,2,422,New Customers,Germany
+C100752,26,20,9002.109999999999,2,2,3,223,Hibernating,Germany
+C100753,19,35,12542.93,3,4,4,344,Loyal Customers,Austria
+C100754,36,33,12664.49,1,4,4,144,At Risk,Netherlands
+C100755,1,31,8629.02,5,4,3,543,Loyal Customers,Germany
+C100756,3,31,8390.48,5,4,3,543,Loyal Customers,Germany
+C100757,14,34,15926.84,3,4,4,344,Loyal Customers,Poland
+C100758,18,20,10667.67,3,3,3,333,Loyal Customers,Germany
+C100759,33,37,16757.54,2,4,5,245,At Risk,Austria
+C100760,23,15,3484.89,2,2,1,221,Lost,Netherlands
+C100761,13,14,5363.75,3,2,2,322,Needs Attention,Germany
+C100762,15,4,1155.72,3,1,1,311,Needs Attention,Germany
+C100763,7,36,10635.93,4,4,3,443,Loyal Customers,Germany
+C100764,35,14,6373.17,1,2,2,122,Lost,Poland
+C100765,43,47,23555.010000000002,1,5,5,155,At Risk,Germany
+C100766,37,36,12992.67,1,4,4,144,At Risk,Germany
+C100767,1,45,17198.079999999998,5,5,5,555,Champions,Germany
+C100768,20,38,18848.87,2,5,5,255,At Risk,Germany
+C100769,1,37,16120.28,5,4,4,544,Champions,Netherlands
+C100770,3,53,18622.9,5,5,5,555,Champions,Germany
+C100771,42,11,3027.5800000000004,1,1,1,111,Lost,Austria
+C100772,2,49,18120.54,5,5,5,555,Champions,Netherlands
+C100773,45,26,7678.28,1,3,2,132,Hibernating,Poland
+C100774,9,13,3027.7599999999998,4,2,1,421,New Customers,Germany
+C100775,37,1,74.97,1,1,1,111,Lost,Poland
+C100776,25,5,1346.98,2,1,1,211,Lost,Netherlands
+C100777,7,42,21424.45,4,5,5,455,Champions,Germany
+C100778,15,3,3057.8,3,1,1,311,Needs Attention,France
+C100779,16,15,3436.3900000000003,3,2,1,321,Needs Attention,Poland
+C100780,11,32,10671.49,4,4,3,443,Loyal Customers,Germany
+C100781,28,23,8842.67,2,3,3,233,Hibernating,Poland
+C100782,1,7,1795.98,5,1,1,511,New Customers,Austria
+C100783,3,37,17579.35,5,5,5,555,Champions,Netherlands
+C100784,21,35,11750.74,2,4,3,243,At Risk,Belgium
+C100785,33,6,4756.04,2,1,2,212,Lost,Germany
+C100786,13,3,1206.68,3,1,1,311,Needs Attention,France
+C100787,34,3,1353.01,1,1,1,111,Lost,Germany
+C100788,12,3,1216.5700000000002,3,1,1,311,Needs Attention,France
+C100789,4,12,5253.2,5,2,2,522,New Customers,Netherlands
+C100790,6,31,11447.039999999999,4,4,3,443,Loyal Customers,Germany
+C100791,28,39,23012.71,2,5,5,255,At Risk,Germany
+C100792,50,12,3980.7200000000003,1,2,1,121,Lost,Germany
+C100793,24,31,12895.17,2,4,4,244,At Risk,Germany
+C100794,1,30,8153.13,5,4,2,542,Loyal Customers,Germany
+C100795,9,9,3359.52,4,1,1,411,New Customers,Germany
+C100796,5,7,1636.12,5,1,1,511,New Customers,Germany
+C100797,10,36,15769.08,4,4,4,444,Champions,Germany
+C100798,5,41,15281.02,5,5,4,554,Champions,France
+C100799,1,22,11140.32,5,3,3,533,Loyal Customers,Netherlands

@@ -1,0 +1,61 @@
+ProductID,ProductName,Category,UnitPrice
+P0001,Electronics Purpose 1,Electronics,527.12
+P0002,Electronics Brother 2,Electronics,513.78
+P0003,Electronics Ago 3,Electronics,752.55
+P0004,Electronics Site 4,Electronics,651.06
+P0005,Electronics Face 5,Electronics,62.86
+P0006,Electronics Election 6,Electronics,82.53
+P0007,Electronics Dog 7,Electronics,557.34
+P0008,Electronics Chair 8,Electronics,458.13
+P0009,Electronics Since 9,Electronics,263.76
+P0010,Electronics Blue 10,Electronics,400.04
+P0011,Home Require 11,Home & Kitchen,191.9
+P0012,Home Sit 12,Home & Kitchen,208.39
+P0013,Home Wait 13,Home & Kitchen,144.69
+P0014,Home Offer 14,Home & Kitchen,102.49
+P0015,Home Begin 15,Home & Kitchen,74.97
+P0016,Home Performance 16,Home & Kitchen,135.26
+P0017,Home Knowledge 17,Home & Kitchen,85.54
+P0018,Home Almost 18,Home & Kitchen,145.38
+P0019,Home All 19,Home & Kitchen,172.4
+P0020,Home Better 20,Home & Kitchen,25.86
+P0021,Apparel Discover 21,Apparel,8.15
+P0022,Apparel Early 22,Apparel,38.14
+P0023,Apparel Mouth 23,Apparel,135.02
+P0024,Apparel Play 24,Apparel,99.77
+P0025,Apparel Agreement 25,Apparel,32.42
+P0026,Apparel Option 26,Apparel,134.42
+P0027,Apparel Decide 27,Apparel,74.73
+P0028,Apparel Sense 28,Apparel,75.61
+P0029,Apparel Rate 29,Apparel,140.85
+P0030,Apparel Science 30,Apparel,16.45
+P0031,Beauty Offer 31,Beauty & Personal Care,21.14
+P0032,Beauty Kind 32,Beauty & Personal Care,48.93
+P0033,Beauty Discussion 33,Beauty & Personal Care,19.66
+P0034,Beauty List 34,Beauty & Personal Care,55.96
+P0035,Beauty Perform 35,Beauty & Personal Care,21.06
+P0036,Beauty Fall 36,Beauty & Personal Care,12.44
+P0037,Beauty Table 37,Beauty & Personal Care,20.52
+P0038,Beauty True 38,Beauty & Personal Care,36.71
+P0039,Beauty According 39,Beauty & Personal Care,18.21
+P0040,Beauty Song 40,Beauty & Personal Care,15.1
+P0041,Sports Sure 41,Sports & Outdoors,259.48
+P0042,Sports Collection 42,Sports & Outdoors,102.92
+P0043,Sports Save 43,Sports & Outdoors,114.62
+P0044,Sports Knowledge 44,Sports & Outdoors,26.03
+P0045,Sports Grow 45,Sports & Outdoors,113.64
+P0046,Sports Fall 46,Sports & Outdoors,86.79
+P0047,Sports Clearly 47,Sports & Outdoors,187.04
+P0048,Sports Dinner 48,Sports & Outdoors,69.56
+P0049,Sports Source 49,Sports & Outdoors,267.63
+P0050,Sports Great 50,Sports & Outdoors,279.6
+P0051,Toys Blue 51,Toys & Games,16.48
+P0052,Toys Best 52,Toys & Games,17.35
+P0053,Toys Husband 53,Toys & Games,18.26
+P0054,Toys Bill 54,Toys & Games,76.25
+P0055,Toys Her 55,Toys & Games,19.03
+P0056,Toys Throw 56,Toys & Games,103.02
+P0057,Toys Guy 57,Toys & Games,91.74
+P0058,Toys Pm 58,Toys & Games,99.28
+P0059,Toys Everything 59,Toys & Games,65.5
+P0060,Toys Surface 60,Toys & Games,119.62

@@ -1,0 +1,11 @@
+{
+  "rows_raw": 38995,
+  "duplicates_removed": 382,
+  "missing_customer_id": 579,
+  "missing_category_backfilled": 156,
+  "price_typos_fixed": 202,
+  "returns_count": 789,
+  "rows_clean": 38613,
+  "total_revenue_gross": 8525239.01,
+  "total_returns_value": -165540.51
+}
