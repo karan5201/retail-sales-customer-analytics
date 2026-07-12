@@ -1,6 +1,10 @@
 # Retail Sales & Customer Segmentation Analytics
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B)
+
 *End-to-end BI project: SQL data mart → Python data cleaning & RFM/cohort analysis → interactive Streamlit dashboard.*
+
+> **Resume summary (STAR):** Built an end-to-end retail analytics pipeline (SQL → Python → Streamlit) cleaning 39K+ transactions, segmenting customers via RFM analysis, and surfacing revenue-driving customer segments through an interactive dashboard — identifying that under 30% of customers drove the majority of revenue.
 
 ![Revenue trend](assets/revenue_trend.png)
 
