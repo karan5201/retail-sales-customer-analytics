@@ -39,7 +39,7 @@ streamlit run dashboard/app.py
 ```
 
 ### Live demo
-Deployed on Streamlit Community Cloud: **[add your link here after deploying](https://share.streamlit.io)**
+Deployed on Streamlit Community Cloud: **[](https://share.streamlit.io)**
 
 ### Project structure
 ```
