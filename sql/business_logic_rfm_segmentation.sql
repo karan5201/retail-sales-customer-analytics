@@ -1,12 +1,5 @@
--- ============================================================================
--- RFM Customer Segmentation (SQL view replacing the RFM half of
--- scripts/02_rfm_cohort_analysis.py so this stage runs without Python)
--- ============================================================================
--- Business purpose: identify which customers drive the most revenue and which
--- are at risk of churning, using Recency / Frequency / Monetary scoring.
--- Segment rulebook and thresholds match the project's original analysis
--- exactly - this is a like-for-like port, not a redesign.
--- ============================================================================
+-- RFM segmentation. Ports the RFM half of scripts/02_rfm_cohort_analysis.py
+-- to SQL so it runs without Python. Same rules, same thresholds.
 
 WITH customer_metrics AS (
   SELECT
@@ -21,8 +14,7 @@ WITH customer_metrics AS (
   ),
 
 rfm_scores AS (
-  -- Quintile scoring 1 (worst) to 5 (best).
--- Recency is inverted: fewer days since last order = higher score.
+  -- quintile 1-5, recency inverted (fewer days = higher score)
 SELECT
   customer_id,
   recency_days,
@@ -34,8 +26,6 @@ SELECT
   FROM customer_metrics
   )
 
--- Segment rulebook (matches scripts/02_rfm_cohort_analysis.py exactly,
--- order matters - first matching rule wins):
 SELECT
 customer_id,
 recency_days,
@@ -54,11 +44,6 @@ END AS rfm_segment
 FROM rfm_scores
 ORDER BY monetary DESC;
 
--- ============================================================================
--- Business interpretation (for findings.md):
--- - Champions and Loyal Customers are the retention priority: cheapest
---   revenue to protect, most expensive to lose.
--- - At Risk customers were previously frequent but havent ordered
---   recently - the highest-ROI target for a win-back campaign.
--- - Lost customers are typically not worth re-targeting unless CAC is low.
--- ============================================================================
+-- Champions/Loyal = protect them, cheapest revenue to keep.
+-- At Risk = used to be frequent, haven't ordered in a while, best win-back target.
+-- Lost = usually not worth chasing unless CAC is low.
